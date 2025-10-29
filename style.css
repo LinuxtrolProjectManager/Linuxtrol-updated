@@ -1,0 +1,61 @@
+solid #ec4899;
+}
+
+.instagram-badge {
+  background: rgba(225, 48, 108, 0.2);
+  color: #e1306c;
+  border: 1px solid #e1306c;
+}
+
+.tiktok-badge {
+  background: rgba(255, 0, 80, 0.2);
+  color: #ff0050;
+  border: 1px solid #ff0050;
+}
+
+.youtube-badge {
+  background: rgba(255, 0, 0, 0.2);
+  color: #ff0000;
+  border: 1px solid #ff0000;
+}
+
+.twitter-badge {
+  background: rgba(29, 161, 242, 0.2);
+  color: #1da1f2;
+  border: 1px solid #1da1f2;
+}
+
+.facebook-badge {
+  background: rgba(24, 119, 242, 0.2);
+  color: #1877f2;
+  border: 1px solid #1877f2;
+}
+
+.linkedin-badge {
+  background: rgba(0, 119, 181, 0.2);
+  color: #0077b5;
+  border: 1px solid #0077b5;
+}
+
+.discord-badge {
+  background: rgba(88, 101, 242, 0.2);
+  color: #5865f2;
+  border: 1px solid #5865f2;
+}
+
+.twitch-badge {
+  background: rgba(145, 70, 255, 0.2);
+  color: #9146ff;
+  border: 1px solid #9146ff;
+}
+
+.apps-badge {
+  background: rgba(16, 185, 129, 0.2);
+  color: #10b981;
+  border: 1px solid #10b981;
+}
+
+.games-badge {
+  background: rgba(245, 158, 11, 0.2);
+  color: #f59e0b;
+  border: 1px solid #f59e0b;
